@@ -1,0 +1,16 @@
+table{
+    padding: 8px;
+    border: 1px;
+    text-align: right;
+    vertical-align: middle;
+    background-color: lightblue;
+}
+td{
+    padding: 8px;
+    border: 1px solid black;
+    text-align: right;
+    vertical-align: middle;
+}
+tr:nth-child(even){
+background-color: orange;
+}
